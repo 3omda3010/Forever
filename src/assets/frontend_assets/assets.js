@@ -101,7 +101,7 @@ export const products = [
     description:
       "A lightweight, usually knitted, pullover shirt, close-fitting and with a round neckline and short sleeves, worn as an undershirt or outer garment.",
     price: 100,
-    image: [p_img1],
+    image: [p_img1, p_img2_1, p_img2_3, p_img2_4],
     category: "Women",
     subCategory: "Topwear",
     sizes: ["S", "M", "L"],

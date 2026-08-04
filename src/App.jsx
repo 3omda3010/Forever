@@ -10,11 +10,17 @@ import Orders from "./pages/Orders";
 import Login from "./pages/Login";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
+import { useContext } from "react";
+import { ShopContext } from "./context/ShopContext";
+import { ToastContainer } from "react-toastify";
 
 const App = () => {
+  const { cartItems } = useContext(ShopContext);
+
   return (
     <div className="px-4 sm:px-[5vx] md:px-[7vm] lg:px-[9vw]">
-      <Navbar />
+      <ToastContainer />
+      <Navbar cartItems={cartItems} />
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/collection" element={<Collection />} />
